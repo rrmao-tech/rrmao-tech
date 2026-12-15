@@ -4,51 +4,65 @@
 
 Finance and business professional with 20+ years of international experience across China, the USA, Australia, Europe and APAC.
 
-I combine senior finance expertise with hands-on data analytics and AI evaluation capabilities to transform complex business information into actionable insights.
+Combining senior finance expertise, business analysis, hands-on data analytics and practical AI evaluation experience to transform complex business information into actionable insights and better business decisions.
 
-### Professional Expertise
+## Professional Expertise
 
 - **Finance & Business:** FP&A, financial management, management reporting, budgeting, forecasting and finance transformation.
 - **Business Analysis:** Requirements analysis, KPI development, process improvement, data validation and stakeholder engagement.
 - **Data Analytics:** SQL, Python, Pandas, Power BI, Tableau, Excel and SAP.
-- **AI Evaluation:** Multilingual AI evaluation, business and finance content assessment, language quality and analytical reasoning.
+- **AI Evaluation:** Multilingual AI evaluation, finance and business content assessment, language quality and analytical reasoning.
 
-### Technical Skills
+## Technical Skills
 
 | Area | Tools & Technologies |
 |---|---|
 | Data Analysis | SQL, Python, Pandas, NumPy |
 | Business Intelligence | Power BI, Tableau, Excel |
-| Databases | SQL, relational data analysis |
+| Databases | SQL, Relational Data Analysis |
 | Enterprise Systems | SAP |
 | AI & Evaluation | ChatGPT, Claude, Gemini, Grok |
 
-### Featured Projects
+## Featured Projects
 
-**1. Mega Supermart – BI & Business Analytics**
+### 1. Mega Supermart – Business Intelligence & Data Analytics Portfolio
 
-End-to-end business intelligence project combining SQL, data analysis and executive dashboard reporting.
+A connected three-project retail analytics portfolio demonstrating workforce analysis, financial and operational performance measurement, and year-on-year store performance evaluation.
 
-[View Project](https://github.com/rrmao-tech/Mega-Supermart-2025-BI-Analytics)
+**Project progression:**
 
-**2. AI Language Evaluation – Finance & Mandarin Portfolio**
+- **Task 1 – Workforce Analytics:** Employee composition, absenteeism patterns, exploratory analysis and statistical interpretation.
+- **Task 2 – Retail Financial & Operational Analytics:** SQL-based sales analysis, profitability, labour costs and staffing efficiency.
+- **Task 3 – Store Performance (2024–2025):** Year-on-year comparisons, customer footfall, purchase conversion and correlation analysis.
 
-A multilingual portfolio demonstrating Mandarin Chinese, Business Chinese, Finance Mandarin and AI language evaluation capabilities.
+**Skills:** SQL, Python, Excel, Data Analytics, Statistical Analysis, Business Intelligence and Dashboard Development.
 
-[View Portfolio](https://github.com/rrmao-tech/AI-Language-Evaluation-Finance-Mandarin-Portfolio)
+[View Task 1 – Workforce Analytics](https://github.com/rrmao-tech/employee-absenteeism-analysis)
 
-### Professional Qualifications
+[View Task 2 – Retail BI & Analytics](https://github.com/rrmao-tech/Mega-Supermart-2025-BI-Analytics)
 
-MCom | FCMA | FCPA | CGMA | FCPAi
+[View Task 3 – Store Performance Analysis](https://github.com/rrmao-tech/Mega-Supermart-Task3-Store-Performance-Analysis)
 
-### Languages
+### 2. AI Language Evaluation – Finance & Mandarin Portfolio
 
-- Mandarin Chinese – Native
-- English – Close to native proficiency
+A multilingual portfolio demonstrating Mandarin Chinese, Business Chinese, Finance Mandarin, financial terminology and AI language evaluation capabilities.
 
-### Connect
+**Skills:** Mandarin Language Evaluation, Finance Domain Expertise, Business Communication, Voice & Transcription Quality and AI Assessment.
+
+[View AI Language Evaluation Portfolio](https://github.com/rrmao-tech/AI-Language-Evaluation-Finance-Mandarin-Portfolio)
+
+## Professional Qualifications
+
+**MCom | FCMA | FCPA | CGMA | FCPAi**
+
+## Languages
+
+- **Mandarin Chinese:** Native
+- **English:** Close to native proficiency
+
+## Connect
 
 - [LinkedIn](https://www.linkedin.com/in/rrmao/)
-- [GitHub Projects](https://github.com/rrmao-tech?tab=repositories)
+- [GitHub Repositories](https://github.com/rrmao-tech?tab=repositories)
 
-**Interested in international remote opportunities across Finance, Business Analysis, Data Analytics and AI Evaluation.**
+**Interested in genuinely international remote opportunities across Finance, FP&A, Business Analysis, Data Analytics and AI Evaluation.**
