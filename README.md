@@ -1,124 +1,88 @@
 # Rainee (Ruirui) Mao
 
-### Senior Business Analyst | Finance & Data Analytics | AI Evaluation
+**Senior Business Analyst | Finance & Data Analytics | AI Evaluation**
 
-**MCom | FCMA | FCPA | CGMA | FCPAi**
+MCom | FCMA | FCPA | CGMA | FCPAi
 
 🌏 Australia | Open to Fully Remote International Opportunities
 
----
-
 ## 👋 Professional Profile
 
-Senior finance and business analytics professional with **20+ years of international experience** across China, the USA, Australia, Europe and APAC.
+Senior finance and business analytics professional with **20+ years of international experience** across the USA, Australia, Europe, APAC and China.
 
-Combining extensive finance leadership and commercial expertise with hands-on capabilities in data analytics, business intelligence and AI evaluation.
+Combining finance leadership, FP&A and commercial expertise with hands-on capabilities in data analytics, business intelligence and AI evaluation.
 
-Experienced in translating complex business and financial information into actionable insights, performance reporting and data-driven decisions.
+Experienced in transforming complex financial and business data into actionable insights and strategic decisions.
 
-**Core expertise:** FP&A · Financial Management · Business Analysis · Financial Transformation · Data Analytics · Business Intelligence
+**Core Expertise:** FP&A · Financial Management · Business Analysis · Financial Transformation · Data Analytics · Business Intelligence
 
-**Technical skills:** SQL · Python · Pandas · Power BI · Tableau · Excel · SAP
+**Technical Skills:** SQL · Python · Pandas · Power BI · Tableau · Advanced Excel · SAP · Oracle · Xero
 
-**AI experience:** Paid AI evaluation projects through Mercor, alongside practical evaluation and application of ChatGPT, Claude, Gemini and Grok.
+**AI Experience:** Paid AI evaluation projects through Mercor, alongside practical evaluation of ChatGPT, Claude, Gemini and Grok.
 
-**Languages:** Native Mandarin Chinese | Near-native English proficiency
-
----
+**Languages:** Close to native English proficiency | Native Mandarin Chinese
 
 ## 📊 Data Analytics Portfolio
 
-Three practical analytics projects demonstrating an end-to-end progression from workforce analysis to financial performance and business intelligence.
+Three practical projects demonstrating workforce, financial and commercial analytics.
 
 ### 01 | Workforce Analytics
 **Employee Absenteeism Analysis**
 
-Workforce analytics exploring employee absenteeism, workforce patterns and operational performance.
-
-Key focus:
-- Workforce data analysis and validation
-- Absenteeism patterns and KPI development
-- Operational insights and reporting
+- Workforce patterns, absenteeism analysis and KPI development.
+- Statistical analysis and operational insights.
 
 🔗 [View Project Repository](https://github.com/rrmao-tech/employee-absenteeism-analysis)
 
 ### 02 | Retail Financial & Operational Analytics
 **Mega Supermart | Task 2**
 
-End-to-end retail analytics combining SQL, financial analysis and executive dashboard development.
-
-Selected business insights:
-- Net revenue: **CAD 121.12 million**
-- Gross profit: **CAD 44.30 million**
+- Net revenue: **CAD 121.12M**
+- Gross profit: **CAD 44.30M**
 - Gross profit margin: **36.58%**
 - Transactions analysed: **426,130**
-- Weighted employee absenteeism: **2.364%**
-
-Key focus:
-- SQL-based data analysis
-- Revenue, profitability and labour cost analysis
-- Workforce absenteeism and financial exposure
-- Executive dashboard and management insights
+- SQL analysis, profitability, labour costs and executive BI reporting.
 
 🔗 [View Project Repository](https://github.com/rrmao-tech/Mega-Supermart-2025-BI-Analytics)
 
 ### 03 | Store Performance & Business Intelligence
 **Mega Supermart | Task 3 | 2024–2025**
 
-Collaborative business intelligence project analysing store performance, sales growth, visitor traffic and purchase conversion.
-
-Selected group-level findings:
 - Net sales growth: **11.08%**
 - Visitor growth: **6.86%**
 - Purchase conversion improvement: **0.42 percentage points**
-- Daily sales and footfall correlation analysis
-
-Key focus:
-- Store-level performance analysis
-- Sales and customer traffic trends
-- Conversion performance
-- Business intelligence and management reporting
+- Store performance, sales trends, footfall and conversion analysis.
 
 🔗 [View Project Repository](https://github.com/rrmao-tech/Mega-Supermart-Task3-Store-Performance-Analysis)
 
----
-
 ## 🤖 AI & Language Evaluation Portfolio
 
-### AI Tutor – Chinese | Multilingual & Finance Language Portfolio
+**AI Tutor – Mandarin | Multilingual & Finance Language Portfolio**
 
-A specialist portfolio demonstrating Mandarin Chinese, English and finance-domain language capabilities for AI evaluation.
+Demonstrating Mandarin, Business Chinese and finance-domain language capabilities for AI evaluation.
 
-Areas of expertise:
-- Mandarin and Business Chinese language assessment
+- Mandarin and business language assessment
 - Finance and accounting terminology
-- Financial translation and domain-specific language quality
-- AI response evaluation and prompt assessment
+- Financial translation and language quality
+- LLM response and prompt evaluation
 - Voice recording and transcription quality
 
-Practical experience includes paid AI evaluation projects through Mercor and independent evaluation of leading large language models.
+Practical experience includes paid AI evaluation projects through Mercor.
 
 🔗 [View AI Language Evaluation Portfolio](https://github.com/rrmao-tech/AI-Language-Evaluation-Finance-Mandarin-Portfolio)
 
----
+## 🛠️ Core Skills
 
-## 🛠️ Technical & Professional Skills
-
-| Category | Capabilities |
+| Area | Capabilities |
 |---|---|
-| Data Analytics | SQL, Python, Pandas |
-| Business Intelligence | Power BI, Tableau, Executive Dashboards |
 | Finance | FP&A, Financial Modelling, Budgeting, Forecasting |
-| Financial Analysis | Profitability, Variance, Cost & Performance Analysis |
-| Business Analysis | Requirements Gathering, KPI Development, UAT |
-| Enterprise Systems | SAP, Advanced Excel |
-| AI & Evaluation | LLM Evaluation, Prompt Assessment, Language Quality |
-
----
+| Analytics | SQL, Python, Pandas, Advanced Excel |
+| BI & Reporting | Power BI, Tableau, Executive Dashboards |
+| Business Analysis | KPI Development, Requirements, UAT |
+| ERP & Accounting Systems | SAP, Oracle, Xero |
+| AI Evaluation | LLM Evaluation, Prompt Assessment, Language Quality |
 
 ## 🎯 Professional Interests
-
-Interested in international opportunities across:
 
 - Senior Business Analysis
 - Finance & FP&A Analytics
@@ -127,15 +91,10 @@ Interested in international opportunities across:
 - Finance Transformation
 - AI Evaluation & Finance Domain Expertise
 
-**Work preference:** Genuinely fully remote international opportunities, without regular office attendance or relocation requirements.
+**Work Preference:** Fully remote international opportunities without regular office attendance or relocation requirements.
 
----
+## 📫 Connect
 
-## 📫 Connect With Me
-
-- 💼 [LinkedIn](https://www.linkedin.com/in/rrmao/)
-- 🐙 [GitHub](https://github.com/rrmao-tech)
-
----
+💼 [LinkedIn](YOUR_LINKEDIN_URL) · 🐙 [GitHub](https://github.com/rrmao-tech)
 
 *Bringing together international finance expertise, analytical thinking and emerging AI capabilities to turn complex data into meaningful business decisions.*
