@@ -95,6 +95,6 @@ Practical experience includes paid AI evaluation projects through Mercor.
 
 ## 📫 Connect
 
-💼 [LinkedIn](YOUR_LINKEDIN_URL) · 🐙 [GitHub](https://github.com/rrmao-tech)
+💼 [LinkedIn](https://www.linkedin.com/in/your-actual-profile/) · 🐙 [GitHub](https://github.com/rrmao-tech)
 
 *Bringing together international finance expertise, analytical thinking and emerging AI capabilities to turn complex data into meaningful business decisions.*
